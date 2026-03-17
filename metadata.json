@@ -1,0 +1,5 @@
+{
+  "name": "URDF to GLB Converter",
+  "description": "Upload a URDF file and its corresponding STL files to view the 3D model, adjust joint poses, and export the result as a GLB file.",
+  "requestFramePermissions": []
+}
